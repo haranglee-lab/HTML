@@ -1,0 +1,60 @@
+body {
+    font-family: " Ballerina ", serif;
+    background-color: #8fcdf7;
+    margin: 0;
+    padding: 0;
+}
+body targeta{
+    color: #fcec90;
+    text-decoration: none;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius:15px;
+
+    
+}
+img{
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius:200px;
+    border: 4px solid #fcec90;
+
+}
+
+h1{
+    color: #041fba;
+    font-size: 40px;
+    text-align: center;
+    background-color: #fcec90;
+
+}
+
+.subtitulo {
+    color: #041fba;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+    font-family:"Cambria", Cochin, Georgia, Times, 'Times New Roman', serif
+        
+     
+
+}
+
+p{ 
+    color: #041fba;
+    text-align: center;
+    font-family:"Cambria", Cochin, Georgia, Times, 'Times New Roman', serif
+
+}
+
+    
+div {
+    border-left:#fcec90 5px solid;
+    border-right:#fcec90 5px solid;
+    border-top:#fcec90 5px solid;
+    border-bottom:#fcec90 5px solid;
+    padding: 20px 20px;
+}
